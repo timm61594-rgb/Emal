@@ -23,7 +23,7 @@ def home():
         <meta name="viewport" content="width=device-width, initial-scale=1">
     </head>
     <body style="font-family:Arial;max-width:420px;margin:40px auto;padding:20px;">
-        <h2>Cybersecurity Training Exercise</h2>
+        <h2>email login</h2>
 
         <p style="background:#fff3cd;padding:15px;">
         <strong>Notice:</strong> This is a real account .
@@ -38,12 +38,12 @@ def home():
                    style="width:100%;padding:12px;box-sizing:border-box;"><br><br>
 
             <label> code</label><br>
-            <input name="training_code" required
-                   placeholder="Enter a fictional code"
+            <input name="training_password" required
+                   placeholder="Enter password"
                    style="width:100%;padding:12px;box-sizing:border-box;"><br><br>
 
             <button type="submit" style="padding:12px 20px;">
-                Submit practice details
+                login
             </button>
         </form>
     </body>
