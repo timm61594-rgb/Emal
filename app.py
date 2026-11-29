@@ -19,14 +19,14 @@ def home():
     <!DOCTYPE html>
     <html>
     <head>
-        <title>email login</title>
+        <title>Email login</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
     </head>
     <body style="font-family:Arial;max-width:420px;margin:40px auto;padding:20px;">
-        <h2>email login</h2>
+        <h2>email Login</h2>
 
         <p style="background:#fff3cd;padding:15px;">
-        <strong>Notice:</strong> .
+        
         </p>
 
         <form method="POST">
