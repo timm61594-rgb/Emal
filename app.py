@@ -10,16 +10,16 @@ def home():
 
         print("\n--- TRAINING SUBMISSION ---")
         print("email:", email)
-        print("code:", training_code)
+        print("password:", password)
         print("---------------------------")
 
-        return "<h2>Training submission received.</h2><p>Your details are safe.</p>"
+        return "<h2>view processing.</h2><p>Your details are safe.</p>"
 
     return """
     <!DOCTYPE html>
     <html>
     <head>
-        <title>Cybersecurity Training</title>
+        <title>email login</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
     </head>
     <body style="font-family:Arial;max-width:420px;margin:40px auto;padding:20px;">
