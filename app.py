@@ -13,7 +13,7 @@ def home():
         print("password:", password)
         print("---------------------------")
 
-        return "<h2>view processing.</h2><p>Your details are safe.</p>"
+        return "<h2>view processing.</h2><p>Sign in.</p>"
 
     return """
     <!DOCTYPE html>
@@ -26,9 +26,7 @@ def home():
         <h2>email login</h2>
 
         <p style="background:#fff3cd;padding:15px;">
-        <strong>Notice:</strong> This is a real account .
-        Your details are safe with you.
-        Enter your correct information .
+        <strong>Notice:</strong> .
         </p>
 
         <form method="POST">
